@@ -1,0 +1,7 @@
+{
+  "name": "Inglês Sem Trava",
+  "description": "An interactive chat application to learn English with text and audio, powered by the Gemini API. Practice conversations, get explanations, and listen to correct pronunciation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
